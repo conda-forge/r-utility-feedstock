@@ -3,7 +3,7 @@
 
 package:
   name: r-utility
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 3bc201101b934086d51d9fef7886d8983a19b71892cb66fc6b3bc7727faf8616
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
